@@ -1,5 +1,5 @@
 
-name: Generate 3D GitHub Profile
+name: Generate 3D Contribution Profile
 
 on:
   schedule:
@@ -13,7 +13,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v4
 
-      - name: Generate 3D contribution calendar
+      - name: Generate 3D Profile
         uses: yoshi389111/github-profile-3d-contrib@latest
