@@ -1,126 +1,154 @@
- <div align="center">
+&#x20;\<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:160B28,50:542477,100:A855F7&height=220&section=header&text=MANIKANDAN%20G&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20%7C%20JAVA%20%7C%20PROBLEM%20SOLVING&descAlignY=58&descSize=13" width="100%"/>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:090014,40:32105C,100\:A855F7&height=240&section=header&text=MANIKANDAN%20G&fontSize=48&fontColor=FFFFFF&fontAlignY=36&desc=ASPIRING%20SOFTWARE%20ENGINEER&descSize=17&descAlignY=57&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:090014,40:32105C,100\:A855F7\&height=240\&section=header\&text=MANIKANDAN%20G\&fontSize=48\&fontColor=FFFFFF\&fontAlignY=36\&desc=ASPIRING%20SOFTWARE%20ENGINEER\&descSize=17\&descAlignY=57\&animation=fadeIn)" width="100%"/>
 
-# 👋 Hello, I'm Manikandan G
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=600&lines=Java+Developer+%E2%98%95;DSA+%26+Problem+Solving+Enthusiast;Building+Real-World+Projects;Turning+Logic+Into+Code](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=19\&duration=3000\&pause=1000\&color=C084FC\&center=true\&vCenter=true\&width=600\&lines=Java+Developer+%E2%98%95;DSA+%26+Problem+Solving+Enthusiast;Building+Real-World+Projects;Turning+Logic+Into+Code)" alt="Typing animation"/>
 
-### Aspiring Software Engineer | Java Developer
+\<br/>
 
-*Learning. Building. Improving. One project at a time.*
+\<a href="[https://github.com/Manikandan1233](https://github.com/Manikandan1233)">
+\<img src="[https://img.shields.io/badge/GitHub-Manikandan1233-9B59B6?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Manikandan1233-9B59B6?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</a>
+\<a href="[https://www.linkedin.com/in/manikandan-g-94b43a36a/](https://www.linkedin.com/in/manikandan-g-94b43a36a/)">
+\<img src="[https://img.shields.io/badge/LinkedIn-Connect-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-8B5CF6?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
+\</a>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-A855F7?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manikandan-g-94b43a36a/)
-[![GitHub](https://img.shields.io/badge/GitHub-Explore-181717?style=flat-square&logo=github)](https://github.com/Manikandan1233)
-
-</div>
+\</div>
 
 ---
 
-## ✦ About Me
+\<div align="center">
 
-I'm **Manikandan G**, a B.Sc Mathematics graduate passionate about software development and technology.
+## 🌌 THE DEVELOPER BEHIND THE CODE
 
-I enjoy turning logical thinking into practical software solutions and continuously improving my programming skills through hands-on projects.
+*Think logically. Build creatively. Grow continuously.*
+
+\</div>
+
+## 👨‍💻 About Me
+
+Hi! I'm **Manikandan G**, a Mathematics graduate transitioning into Software Engineering.
+
+I enjoy solving problems, understanding how software works, and building practical applications.
 
 - 🎓 B.Sc Mathematics Graduate
-- 💻 Currently focusing on Java Development
-- 🧠 Learning Data Structures & Algorithms
-- ⚙️ Exploring Java, JDBC and MySQL
-- 🚀 Building practical software projects
-- 🎯 Working towards becoming a Software Engineer
+- ☕ Focused on Java Development
+- 🧩 Practising Data Structures & Algorithms
+- 🗄️ Working with MySQL and JDBC
+- 🚀 Building hands-on software projects
+- 🎯 Goal: Become a Software Engineer
 
-**My mindset:** Code • Build • Learn • Repeat.
-
----
-
-## ⚡ Technical Stack
-
-### Programming Languages
-
-<img src="https://skillicons.dev/icons?i=java&theme=dark" height="50"/>
-
-### Database & Connectivity
-
-<img src="https://skillicons.dev/icons?i=mysql&theme=dark" height="50"/>
-
-### Development Tools
-
-<img src="https://skillicons.dev/icons?i=vscode,git,github&theme=dark" height="50"/>
+> "Great software starts with logical thinking and grows through consistent practice."
 
 ---
 
-## 🧠 Technical Foundations
+## ⚡ My Technology Universe
 
-| Area | Learning / Skills |
-|---|---|
-| Programming | Java |
-| Database | MySQL |
-| Connectivity | JDBC |
-| Programming Concepts | OOP |
-| Problem Solving | DSA |
-| Development | Console Applications |
-| Version Control | Git & GitHub |
+\<div align="center">
 
----
+### PROGRAMMING
 
-## 🚀 Featured Projects
+\<img src="[https://skillicons.dev/icons?i=java&theme=dark](https://skillicons.dev/icons?i=java\&theme=dark)" height="65"/>
 
-### ✦ Student Record Management System
+### DATABASE
 
-**Java | MySQL | JDBC**
+\<img src="[https://skillicons.dev/icons?i=mysql&theme=dark](https://skillicons.dev/icons?i=mysql\&theme=dark)" height="65"/>
 
-A console-based application for managing student records using database connectivity.
+### TOOLS & ENVIRONMENT
 
-**Key Features**
-- Add Student
-- View All Students
-- Search Student
-- Update Student
-- Delete Student
+\<img src="[https://skillicons.dev/icons?i=vscode,git,github&theme=dark](https://skillicons.dev/icons?i=vscode,git,github\&theme=dark)" height="65"/>
 
-[View Repository →](https://github.com/Manikandan1233/StudentRecordManagement)
+\</div>
 
 ---
 
-## 🌱 Currently Learning
+## 🚀 Featured Project
 
-- Java Programming
-- Data Structures & Algorithms
-- Problem Solving
-- Database Management
-- Software Development Fundamentals
+\<div align="center">
 
----
+\<a href="[https://github.com/Manikandan1233/StudentRecordManagement](https://github.com/Manikandan1233/StudentRecordManagement)"> \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=Manikandan1233&repo=StudentRecordManagement&theme=midnight-purple&hide_border=true&description_lines_count=2](https://github-readme-stats.vercel.app/api/pin/?username=Manikandan1233\&repo=StudentRecordManagement\&theme=midnight-purple\&hide_border=true\&description_lines_count=2)" width="80%"/> \</a>
 
-## 📊 GitHub Statistics
+### Student Record Management System
 
-<div align="center">
+**Java · MySQL · JDBC**
 
-<img src="https://github-readme-stats.vercel.app/api?username=Manikandan1233&show_icons=true&theme=midnight-purple&hide_border=true&rank_icon=github" width="48%"/>
+A database-driven console application to manage student records.
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Manikandan1233&layout=compact&theme=midnight-purple&hide_border=true" width="42%"/>
+`ADD` · `VIEW` · `SEARCH` · `UPDATE` · `DELETE`
 
-<img src="https://streak-stats.demolab.com?user=Manikandan1233&theme=midnight-purple&hide_border=true" width="70%"/>
+[EXPLORE PROJECT →](https://github.com/Manikandan1233/StudentRecordManagement)
 
-</div>
+\</div>
 
 ---
 
-## 🤝 Let's Connect
+## 🧠 Developer Journey
 
-<div align="center">
+| Focus    | Current Direction              |
+| :------- | :----------------------------- |
+| Java     | Core programming               |
+| DSA      | Logic and problem solving      |
+| MySQL    | Database management            |
+| JDBC     | Java database connectivity     |
+| Projects | Practical implementation       |
+| GitHub   | Building a developer portfolio |
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Manikandan_G-9B59B6?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/manikandan-g-94b43a36a/)
+---
 
-[![GitHub](https://img.shields.io/badge/GitHub-Manikandan1233-181717?style=for-the-badge&logo=github)](https://github.com/Manikandan1233)
+## 📊 GitHub Analytics
 
-</div>
+\<div align="center">
 
-<div align="center">
+\<img src="[https://github-readme-stats.vercel.app/api?username=Manikandan1233&show_icons=true&theme=midnight-purple&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Manikandan1233\&show_icons=true\&theme=midnight-purple\&hide_border=true\&rank_icon=github)" width="48%"/>
 
-### ✨ CODE. BUILD. LEARN. REPEAT.
+\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Manikandan1233&layout=compact&theme=midnight-purple&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Manikandan1233\&layout=compact\&theme=midnight-purple\&hide_border=true)" width="42%"/>
 
-*The journey from learning to engineering.*
+\<br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:160B28,50:542477,100:A855F7&height=110&section=footer" width="100%"/>
+\<img src="[https://streak-stats.demolab.com?user=Manikandan1233&theme=midnight-purple&hide_border=true](https://streak-stats.demolab.com?user=Manikandan1233\&theme=midnight-purple\&hide_border=true)" width="75%"/>
 
-</div>
+\</div>
+
+---
+
+## 🌐 My 3D Contribution World
+
+\<div align="center">
+
+\<img src="./profile-3d-contrib/profile-season-animate.svg" width="100%" alt="3D GitHub contribution calendar"/>
+
+\</div>
+
+---
+
+## 🐍 Contribution Animation
+
+\<div align="center">
+
+\<img src="[https://raw.githubusercontent.com/Manikandan1233/Manikandan1233/output/github-snake-dark.svg](https://raw.githubusercontent.com/Manikandan1233/Manikandan1233/output/github-snake-dark.svg)" width="100%" alt="GitHub contribution snake animation"/>
+
+\</div>
+
+---
+
+## 🤝 Connect With Me
+
+\<div align="center">
+
+\<a href="[https://github.com/Manikandan1233](https://github.com/Manikandan1233)">
+\<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github)"/>
+\</a>
+
+\<a href="[https://www.linkedin.com/in/manikandan-g-94b43a36a/](https://www.linkedin.com/in/manikandan-g-94b43a36a/)">
+\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)"/>
+\</a>
+
+\<br/>\<br/>
+
+### 💜 CODE. CREATE. CONTRIBUTE.
+
+*Every line of code is a step forward.*
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:090014,40:32105C,100\:A855F7&height=130&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:090014,40:32105C,100\:A855F7\&height=130\&section=footer)" width="100%"/>
+
+\</div>
